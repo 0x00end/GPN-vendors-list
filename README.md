@@ -18,4 +18,4 @@ A curated list of vendors for gaming peripherals, mechanical keyboards, audio ge
 | **StacksKB** | [stackskb.com](https://stackskb.com) |
 | **The Audio Store** | [theaudiostore.in](https://theaudiostore.in) |
 | **Waimers** | [waimers.in](https://waimers.in) |
-| **XTRO** | [xtro.gg](https://xtro.gg) |
+| **XTRO** | [xtro.gg](https://xtro.gg) | **Kyoren** | [kyoren.com](https://kyorengg.com/) |
