@@ -11,6 +11,7 @@ A curated list of vendors for gaming peripherals, mechanical keyboards, audio ge
 | **GenesisPC** | [genesispc.in](https://genesispc.in) |
 | **Headphone Zone** | [headphonezone.in](https://headphonezone.in) |
 | **Keyora** | [keyora.store](https://keyora.store) |
+| **Kyoren** | [kyoren.com](https://kyorengg.com/) |
 | **Loadout** | [loadout.co.in](https://loadout.co.in) |
 | **NeoMacro** | [neomacro.in](https://neomacro.in) |
 | **NMPC** | [nmpc.in](https://nmpc.in) |
@@ -18,4 +19,4 @@ A curated list of vendors for gaming peripherals, mechanical keyboards, audio ge
 | **StacksKB** | [stackskb.com](https://stackskb.com) |
 | **The Audio Store** | [theaudiostore.in](https://theaudiostore.in) |
 | **Waimers** | [waimers.in](https://waimers.in) |
-| **XTRO** | [xtro.gg](https://xtro.gg) | **Kyoren** | [kyoren.com](https://kyorengg.com/) |
+| **XTRO** | [xtro.gg](https://xtro.gg) 
